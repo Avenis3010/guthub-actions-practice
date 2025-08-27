@@ -1,0 +1,14 @@
+name : HEllo world!
+
+on: [push]
+
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: checkout code
+        uses: actions/checkout@v4
+
+      - name: print message
+        run: echo "hello from github-actions"
+
